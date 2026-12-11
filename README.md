@@ -33,23 +33,6 @@ Setiap zona memuat papan materi (What, Why, How, Mesin Logika, Contoh), analogi 
 | `favicon.svg` | Ikon tab |
 | `.nojekyll` | Mencegah GitHub Pages memproses situs dengan Jekyll |
 
-## Menjalankan di komputer sendiri
-
-Karena `particles.js` adalah *ES module*, buka situs lewat server lokal, bukan dengan klik dua kali pada file:
-
-```bash
-python -m http.server 8000
-```
-
-Setelah itu buka `http://localhost:8000` di browser. Cara lain: pakai ekstensi **Live Server** di VS Code.
-
-## Publikasi dengan GitHub Pages
-
-1. Buat repository baru di GitHub, misalnya `kebun-satwa-automata`.
-2. Pilih **Add file → Upload files**, lalu seret **semua file di folder ini** (termasuk `.nojekyll`). Setelah itu tekan **Commit changes**.
-3. Buka **Settings → Pages**. Pada *Build and deployment*, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu **Save**.
-4. Tunggu 1–2 menit. Situs akan tersedia di `https://<username>.github.io/kebun-satwa-automata/`.
-
 ## Catatan
 
 - **Butuh koneksi internet.** GSAP, Three.js, dan Google Fonts dimuat dari CDN. Tanpa internet, materi dan simulasi tetap berjalan, tetapi animasi halus dan partikel 3D tidak aktif.
